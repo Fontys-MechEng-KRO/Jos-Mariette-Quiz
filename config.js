@@ -1,5 +1,5 @@
 /**
- * Configuratie voor de Jubileumquiz van Jos & Mariette (42 jaar getrouwd)
+ * Configuratie voor de Jubileumquiz van Jos & Mariette
  *
  * De Supabase-gegevens hieronder zijn alvast overgenomen uit je bestaande
  * Supabase-project (van het kerstdiner).
@@ -11,15 +11,15 @@
  */
 window.QUIZ_CONFIG = {
   TITLE: "De Grote Jos & Mariette Quiz",
-  SUBTITLE: "42 jaar samen • Familiequiz",
+  SUBTITLE: "Herinneringen van vroeger tot nu",
   COUPLE_NAMES: {
     jos: "Jos",
     mariette: "Mariette"
   },
 
-  // Je bestaande Supabase-project (eigen losse tabel: jubileum_quiz_questions)
-  SUPABASE_URL: "https://ikfmxvwxeptunpvttlbe.supabase.co",
-  SUPABASE_ANON_KEY: "sb_publishable_BwwvldeudV94NKeGrGfBAg_ReWAyG3q",
+  // Je Supabase-project (Jos-Mariette-Quiz)
+  SUPABASE_URL: "https://oovjzazyexeadafswemh.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_xI1VhzC81ubnnyJ528RisA_6q-EsPDU",
   SUPABASE_TABLE: "jubileum_quiz_questions",
 
   // De vier rondes (pas namen of omschrijvingen gerust aan)
@@ -58,7 +58,7 @@ window.QUIZ_CONFIG = {
       number: 4,
       shortName: "Ronde 4",
       title: "Wie kent wie het best?",
-      subtitle: "Na 42 jaar elkaar door en door",
+      subtitle: "Hoe goed kennen jullie elkaar door en door?",
       description: "Geen vast antwoord: Jos of Mariette schrijft het eigen antwoord op, en de ander moet raden wat er is opgeschreven!",
       hasAnswer: false,
       hasTargetPerson: true,

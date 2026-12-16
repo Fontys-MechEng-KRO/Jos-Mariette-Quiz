@@ -1,5 +1,5 @@
 /* ==========================================================================
-   De Grote Jos & Mariette Quiz (42 jaar getrouwd) — Applicatielogica
+   De Grote Jos & Mariette Quiz — Applicatielogica
    ========================================================================== */
 
 (function () {
@@ -922,7 +922,7 @@
   async function shareQuizLink() {
     const url = window.location.href;
     const shareText =
-      "Help mee met de jubileumquiz voor Jos & Mariette (42 jaar getrouwd)! Voeg via deze link je eigen vragen (met antwoorden) toe:";
+      "Help mee met de jubileumquiz voor Jos & Mariette! Voeg via deze link je eigen vragen (met antwoorden) toe:";
 
     if (navigator.share) {
       try {
